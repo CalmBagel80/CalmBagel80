@@ -1,16 +1,22 @@
-## Hi there 👋
+# Sup, I'm CalmBagel80 👋
 
-<!--
-**CalmBagel80/CalmBagel80** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Currently building side projects
 
-Here are some ideas to get you started:
+**Tech I use:** `TypeScript` · `R` · `Python` · `TypeScript & React` · `C++` · `Rust`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🌱 Learning Ukrainian and French
+- 📍 Based in Perth Australia
+- 🔭 Currently building a weekend experiment
+
+### Off the clock
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Off-screen
+
+- Loves swimming and rock climbing
+- A firm believer in good documentation
+
+_Feel free to reach out if something here resonates._
